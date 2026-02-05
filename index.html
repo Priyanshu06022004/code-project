@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+
+    <style type="text/css">
+        .main{
+            width: 1000px;
+            height: 540px;
+            background: #f44336;
+        }
+        /* REWRITE: removed invalid text that was breaking CSS */
+
+        .row1{
+            width: 1000px;
+            height: 100px;
+            background: #e91e63;
+            font-size: 50px;
+            text-align: center;
+            line-height: 100px;
+            color: white;
+        }
+
+        .row2{
+            width: 1000px;
+            height: 40px;
+            background: #9C27B0;
+            font-size: 25px;
+        }
+
+        .row2-col1{
+            width: 200px;
+            height: 40px;
+            background: #3F51B5;
+            float: left;
+            color: white;
+            text-align: center;
+            line-height: 40px;
+        }
+
+        .row2-col2{
+            width: 200px;
+            height: 40px;
+            background: #009688;
+            float: left;
+            color: white;
+            text-align: center;
+            line-height: 40px;
+        }
+
+        .row2-col3{
+            width: 200px;
+            height: 40px;
+            background: #FF9800;
+            float: left;
+            color: white;
+            text-align: center;
+            line-height: 40px;
+        }
+
+        .row2-col4{
+            width: 200px;
+            height: 40px;
+            background: #4CAF50;
+            float: left;
+            color: white;
+            text-align: center;
+            line-height: 40px;
+        }
+
+        .row2-col5{
+            width: 200px;
+            height: 40px;
+            background: #795548;
+            float: left;
+            color: white;
+            text-align: center;
+            line-height: 40px;
+        }
+
+        .row3{
+            width: 1000px;
+            height: 200px;
+            background: #9E9E9E;
+        }
+
+        .row3-col1{
+            width: 250px;
+            height: 200px;
+            background: #FFEB3B;
+            float: left;
+            text-align: center;
+            font-size: 25;
+
+        }
+
+        .row3-col2{
+            width: 750px;
+            height: 200px;
+            background: #8BC34A;
+            float: left;
+        }
+        .row3-col1-row1{
+            width: 250px;
+            height: 40px;
+            background: #FF9800;
+        }
+        .row3-col1-row2{
+            width: 250px;
+            height: 40px;
+            background: #dd0808;
+        }
+        .row3-col1-row3{
+            width: 250px;
+            height: 40px;
+            background: #9C27B0;
+        }
+        .row3-col1-row4{
+            width: 250px;
+            height: 40px;
+            background: #dd0808;
+        }
+        .row3-col1-row5{
+            width: 250px;
+            height: 40px;
+            background: #3F51B5;
+        }
+        .row4{
+            width: 1000px;
+            height: 150px;
+            background: blue;
+            color: white;
+            font-size: 30px;
+            text-align: center;
+        }
+        .row5{
+            width: 1000px;
+            height: 100px;
+            background: #795548;
+        }
+        .row5-col1{
+            width: 330px;
+            height: 100px;
+            float: left;
+            background: #3F51B5;
+        }
+        .row5-col2{
+            width: 330px;
+            height: 100px;
+             float: left;
+             background: #e91e63;
+        }
+        .row5-col3{
+            width: 330px;
+            height: 100px;
+             float: left;
+             background: #dd0808;
+        }
+        .row6{
+            width: 1000;
+            height: 50px;
+            text-align: center;
+            font-size: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+
+        <div class="row1">
+            Welcome To Priyanshu Tiwari World
+        </div>
+
+        <div class="row2">
+            <div class="row2-col1">Home</div>
+            <div class="row2-col2">About</div>
+            <div class="row2-col3">Courses</div>
+            <div class="row2-col4">Gallery</div>
+            <div class="row2-col5">Contact Us</div>
+        </div>
+
+        <!-- FIX: row3-col2 must be inside row3 -->
+        <div class="row3">
+            <div class="row3-col1">
+                <div class="row3-col1-row1">Home</div>
+                <div class="row3-col1-row2">About</div>
+                <div class="row3-col1-row3">Courses</div>
+                <div class="row3-col1-row4">Gallery</div>
+                <div class="row3-col1-row5">Contact Us</div> 
+            </div>
+            <div class="row3-col2">
+                <img src="image.png.jpeg" alt="image missing" width="750" height="200px">
+            </div>
+        </div>
+            <div class="row4">
+                My Vlogs
+            </div>
+            <div class="row5">
+                <div class="row5-col1">
+                    <img src="image.png1.png" alt="lost" width="330" height="100">
+                </div>
+                <div class="row5-col2">
+                    <img src="image.png2.png" alt="lost" width="330" height="100">
+                </div>
+                <div class="row5-col3">
+                    <img src="image.png3.png" alt="lost" width="340" height="100">
+                </div>
+            </div>
+            <div class="row6">
+                Home | About | Courses | Gallery |Contact Us
+            </div>
+    </div>
+</body>
+</html>
